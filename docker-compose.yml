@@ -1,0 +1,8 @@
+services:
+  api:
+    build: .
+    image: ${JOB_NAME}:${BUILD_NUMBER}
+    container_name: ${JOB_NAME}
+    ports:
+      - "8088:8080"
+    restart: unless-stopped
